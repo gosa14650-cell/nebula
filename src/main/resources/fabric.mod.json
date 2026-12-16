@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"nebula","version":"0.1.0","name":"NEBULA","environment":"client",
+"entrypoints":{"client":["nebula.Nebula"]},"mixins":["nebula.mixins.json"],
+"depends":{"minecraft":"1.21.1","fabricloader":">=0.16.0","fabric-api":"*"}}

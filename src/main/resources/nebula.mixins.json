@@ -1,0 +1,2 @@
+{"required":true,"package":"nebula.mixin","compatibilityLevel":"JAVA_21",
+"client":["LightMixin","TimeMixin","WeatherMixin","SkyMixin","CrosshairMixin","MouseMixin"],"injectors":{"defaultRequire":1}}
